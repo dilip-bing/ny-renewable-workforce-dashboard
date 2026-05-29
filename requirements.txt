@@ -1,0 +1,9 @@
+streamlit
+geopandas
+pandas
+plotly
+numpy
+shapely
+requests
+openpyxl
+jupyter
